@@ -1,0 +1,4 @@
+pandas
+numpy
+scikit-learn
+apache-airflow==2.9.3
